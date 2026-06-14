@@ -1,0 +1,43 @@
+Rubric for The Last Seal: Polebound Official Reveal Website
+
+
+Rubric 1: The delivery is a single zip file named polebound-site_v1.zip.
+Rubric 2: The site opens by loading index.html with no server.
+Rubric 3: The site has exactly six pages.
+Rubric 4: The delivery includes a README that explains how to open the site.
+Rubric 5: The header navigation links to all six pages.
+Rubric 6: The navigation shows a visible active state for the current page.
+Rubric 7: The header contains the theme toggle control.
+Rubric 8: The Home page displays the supplied logo from reference_img_1.png.
+Rubric 9: The Home page displays the key art from reference_img_2.png as a full width hero image.
+Rubric 10: The Home page displays the tagline text "Two gods. One seal. One last journey."
+Rubric 11: The Home page shows a button labelled "Play Demo".
+Rubric 12: The Story page shows the six lore sections in the order given in the Reference Copy section.
+Rubric 13: The Characters page shows seven character cards.
+Rubric 14: Each character card shows the supplied portrait for that character.
+Rubric 15: The Journey page shows the base map image from reference_img_10.png.
+Rubric 16: The Journey page places exactly five markers.
+Rubric 17: Selecting a marker opens a side panel showing that marker's title.
+Rubric 18: The Gallery page shows six tiles.
+Rubric 19: Gallery tile six starts in a locked state.
+Rubric 20: Gallery tile six reveals reference_img_16.png after the demo completion flag is set.
+Rubric 21: The demo board is a grid of ten columns by ten rows.
+Rubric 22: The demo board places exactly three relics.
+Rubric 23: The demo board places exactly six hazard tiles.
+Rubric 24: The demo board places exactly one exit tile.
+Rubric 25: The player moves with the arrow keys.
+Rubric 26: The player moves with the W, A, S, D keys.
+Rubric 27: The player starts with three lives.
+Rubric 28: Walking onto a hazard tile removes one life.
+Rubric 29: The exit ends the level with a win only after all three relics are collected.
+Rubric 30: The lowest completion time is stored under the localStorage key polebound_best_time.
+Rubric 31: Reaching the win state sets the localStorage flag polebound_demo_unlocked to a true value.
+Rubric 32: The theme toggle switches the site palette between the two supplied themes.
+Rubric 33: The ice theme is the default on first visit.
+Rubric 34: The selected theme is stored under the localStorage key polebound_theme.
+Rubric 35: The companion picker lets the visitor choose the monkey or the dog.
+Rubric 36: The chosen companion is stored under the localStorage key polebound_companion.
+Rubric 37: The chosen companion appears beside the hero in the demo.
+Rubric 38: The layout holds its structure at a 360 pixel viewport width.
+Rubric 39: Every image element carries non-empty alt text.
+Rubric 40: Headings use the Cinzel font.

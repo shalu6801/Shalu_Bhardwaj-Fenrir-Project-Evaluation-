@@ -1,0 +1,27 @@
+Scope of Work 
+
+Pages (six):
+
+Home: title lockup, tagline, a full-bleed key-art hero, a short hook line from the lore, and two display-only buttons (Play Demo, Wishlist) that link within the site; the theme toggle sits in the header.
+
+Story / Lore: the full mythology in ordered sections (three gods, the war, the sealing at the two poles, the world's re-evolution, the antagonist, the dreaming hero), each paired with a supplied illustration.
+
+Characters: a grid of cards, one per figure (hero, monkey companion, dog companion, third god, two sealed gods, antagonist), each with the supplied portrait, name, and a one-to-two-line bio.
+
+Journey (interactive map): a base map image with markers placed along the route from the start to the South Pole; selecting a marker opens a side panel with that mission's title and description.
+
+Gallery / Codex: a grid of supplied concept-art and screenshot tiles; one tile starts locked and is revealed after the demo is completed.
+
+Play the Demo: the embedded Temple Relic Run game with its controls, a live timer, a lives indicator, a best-score readout, and a restart control.
+
+
+Temple Relic Run (the demo):
+
+Top-down, single level on a tile grid.
+Movement by arrow keys and WASD, one step per key press.
+Relics placed on the grid; walking onto a relic collects it.
+Hazard tiles that cost one life on contact; three lives total.
+An exit tile that ends the level once reached.
+A timer counting up during play; the best completion result stored in localStorage and displayed.
+A win state on reaching the exit and a game-over state at zero lives, each with a restart that resets the level.
+On a win, the gallery unlock flag is set.

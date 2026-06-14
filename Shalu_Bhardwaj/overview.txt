@@ -1,0 +1,7 @@
+TITLE: The Last Seal: Polebound - Official Reveal Website
+
+OVERVIEW: The Last Seal: Polebound is an unreleased 2D action-adventure game from Northwake Studio. This project delivers the game's official reveal website: a multi-page site built with HTML, CSS, and vanilla JavaScript that runs entirely in the browser. Its purpose is to introduce the game before launch - present the premise and lore, introduce the cast and the world, lay out the hero's journey across the map, and let a visitor play a short browser demo that conveys the core moment-to-moment loop.
+The site has no server component: no backend, no database, no user accounts, and no paid third-party services. Every piece of saved state - the demo's best score, the gallery unlock, the chosen colour theme, and the selected companion - persists locally through the browser's localStorage. All written copy (lore, character bios, mission text, tagline) and all artwork (logo, key art, character portraits, map base, gallery images, demo sprites, favicon) are supplied as reference assets; the build assembles and presents them rather than authoring them.
+
+BUDGET: 150 to 200 USD
+
